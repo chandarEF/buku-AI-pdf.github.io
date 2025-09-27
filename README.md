@@ -1,1 +1,1 @@
-# artificial-intelligence-pdf.github.io
+# kecerdasan-buatan-pdf1.github.io
